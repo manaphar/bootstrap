@@ -2,8 +2,8 @@
   "schema_version": 1,
   "latest_version": "5.0.5",
   "min_supported_version": "5.0.0",
-  "download_url": "https://github.com/manaphar/mnp-releases/releases/download/v5.0.5.5/Manaphar-Pharmacy-5.0.5.5.msi",
-  "sha256": "70209cc79e4aef605d55d38619393edbf63cea688f079f6c623330c5aeeefcd1",
+  "download_url": "https://github.com/manaphar/mnp-releases/releases/download/v5.0.5.6/Manaphar-Pharmacy-5.0.5.6.msi",
+  "sha256": "045886c5468b2f3f78d2a1339ebaa34ddd678f6e75f643cd48d121049980600a",
   "release_notes": "Nhập hàng từ file Excel mọi bố cục, kể cả file .xls; file nhiều hoá đơn nhập lần lượt từng hoá đơn\nNhập hàng nhắc đối chiếu với kho trước khi lưu, áp dụng cả hàng đọc từ file và AI\nIn tem mã vạch trên giấy A4 (tem Tomy 145 hoặc lưới tự chọn), chỉnh được độ rộng tem\nBán theo đơn phòng khám: bán thuốc thay thế cùng hoạt chất khi thuốc kê thiếu; số lượng làm tròn lên được ghi rõ\nXuất danh sách đơn bán ra file Excel theo tháng",
-  "published_at": "2026-12-16T06:48:44+07:00"
+  "published_at": "2026-12-17T19:36:27+07:00"
 }
